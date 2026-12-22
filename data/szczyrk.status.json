@@ -1,10 +1,10 @@
 {
- "updated": "19.12 08:38 UTC",
+ "updated": "22.12 16:03 UTC",
  "lifts": {
-  "a1": "closed",
+  "a1": "open",
   "b1": "closed",
   "b2": "closed",
-  "b5": "closed",
+  "b5": "open",
   "c3": "closed",
   "m": "open",
   "b3": "open",
