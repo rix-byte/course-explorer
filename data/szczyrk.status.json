@@ -1,15 +1,15 @@
 {
- "updated": "02.01 07:43 UTC",
+ "updated": "02.01 14:51 UTC",
  "lifts": {
-  "a1": "closed",
-  "b1": "closed",
+  "a1": "open",
+  "b1": "open",
   "b2": "closed",
-  "b5": "closed",
-  "c3": "closed",
+  "b5": "open",
+  "c3": "open",
   "m": "open",
   "b3": "open",
-  "b4": "closed",
-  "b6": "closed"
+  "b4": "open",
+  "b6": "open"
  },
  "pistes": {}
 }
